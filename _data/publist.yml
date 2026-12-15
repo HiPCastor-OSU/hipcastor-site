@@ -1,3 +1,12 @@
+- title: "PLEDGE: Progressive Lossy Error-Bounded Compression of 3D Gaussian Splatting"
+  description: Progressive error-bounded lossy compression for 3D Gaussian Splatting representations.
+  authors: Mingze Xia, Yuxiao Li, Baixi Sun, Wenbo Li, Pu Jiao, Sheng Di, Franck Cappello, Hanqi Guo, and Xin Liang.
+  link:
+    url: ""
+    display: Proceedings of the 2027 Data Compression Conference (to appear)
+  highlight: 0
+  series: "DCC '27"
+
 - title: "When Less Work Costs More: Selectivity Inversion of Vector Search on Wafer-Scale Engine"
   authors: Changqing Li, Sheng Di, Wenqian Dong
   institutions: [anl]
@@ -30,7 +39,7 @@
   authors: Wenbo Li, Xuan Wu, Qian Gong, Pu Jiao, Jieyang Chen, Qing Liu, Norbert Podhorszki, Scott Klasky, and Xin Liang.
   link:
     url: ""
-    display: Proceedings of the 39th ACM/IEEE International Conference for High Performance Computing, Networking, Storage and Analysis (to appear)
+    display: Proceedings of the 2026 ACM/IEEE International Conference for High Performance Computing, Networking, Storage and Analysis
   highlight: 0
   series: "SC '26"
 
@@ -81,8 +90,8 @@
   authors: Xuan Wu, Sheng Di, Tripti Agarwal, Kai Zhao, Xin Liang, Franck Cappello
   institutions: [anl, utah, fsu]
   link:
-    url: https://arxiv.org/abs/2603.25206
-    display: "arXiv preprint, 2026 (accepted at ICDE '26)"
+    url: https://doi.org/10.1109/icde65706.2026.00117
+    display: Proceedings of the 42nd IEEE International Conference on Data Engineering, 2026
   highlight: 0
   series: "ICDE '26"
 
@@ -91,28 +100,18 @@
   authors: Mingze Xia, Yuxiao Li, Pu Jiao, Bei Wang, Xin Liang, Hanqi Guo
   institutions: [ohiostate, utah]
   link:
-    url: https://arxiv.org/abs/2510.25143
-    display: "arXiv preprint, 2026 (accepted at ICDE '26)"
+    url: https://doi.org/10.1109/icde65706.2026.00168
+    display: Proceedings of the 42nd IEEE International Conference on Data Engineering, 2026
   highlight: 0
   series: "ICDE '26"
-
-- title: "pMSz: A Distributed Parallel Algorithm for Correcting Extrema and Morse Smale Segmentations in Lossy Compression"
-  description: Parallelizing feature-preserving lossy compressors on distributed systems with multiple GPUs.
-  authors: Yuxiao Li, Mingze Xia, Xin Liang, Bei Wang, Robert Underwood, Sheng Di, Hemant Sharma, Dishant Beniwal, Franck Cappello, Hanqi Guo.
-  institutions: [anl, ohiostate, utah]
-  link:
-    url: https://arxiv.org/abs/2601.01787
-    display: "arXiv preprint, 2026 (accepted at IPDPS '26)"
-  highlight: 0
-  series: "IPDPS '26"
 
 - title: "Mitigating Artifacts in Pre-quantization Based Scientific Data Compressors with Quantization-aware Interpolation"
   description: Recovering lossily-compressed scientific data with a compression-inspired interpolation algorithm.
   authors: Pu Jiao, Sheng Di, Jiannan Tian, Mingze Xia, Xuan Wu, Yang Zhang, Xin Liang, Franck Cappello.
   institutions: [anl, oakland]
   link:
-    url: https://arxiv.org/abs/2602.20097
-    display: "arXiv preprint, 2026 (accepted at IPDPS '26)"
+    url: https://doi.org/10.1109/ipdps65963.2026.00024
+    display: Proceedings of the 40th IEEE International Parallel & Distributed Processing Symposium, 2026
   highlight: 0
   series: "IPDPS '26"
 
